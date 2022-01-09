@@ -39,4 +39,7 @@ return the destination of the pokemon to the edge.
 
 ## Shortest path
 
+This algorithm using dijkstra and search for each node the maximum weight from him to all the other
+and then search for the minimum of all the max weight of each the return is the node we find.
+
 [Shortest_path](https://github.com/B-O-Y-group/OOP-Ex4/blob/26e870835b4cca7352ae068f89af644d34e1101b/client_python/src/GraphAlgo.py#L152)
