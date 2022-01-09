@@ -37,7 +37,7 @@ and the Pokemon to catch.
 
 ## Find edge
 
-*this method gets the pokemon position and determines the edge of this specific pokemon
+* this method gets the pokemon position and determines the edge of this specific pokemon
 by calculating the distance between the pokemon position and every edge node. 
 
 @param pokPos: the position of the pokemon in the graph.
