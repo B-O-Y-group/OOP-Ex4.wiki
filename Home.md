@@ -7,3 +7,4 @@ As many Pokemons as possible with maximum value.
 Data structures and algorithms of this assignment are based on a previous project [OOP-Ex3](https://github.com/B-O-Y-group/OOP-Ex3.git). 
 
 
+![uml](https://github.com/B-O-Y-group/OOP-Ex4/blob/master/UML.jpeg)
