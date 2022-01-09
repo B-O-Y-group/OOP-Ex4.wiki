@@ -1,4 +1,4 @@
-Welcome to the OOP-Ex4 wiki!
+Welcome to the OOP-Ex4 wiki! boy 
 
 
 This project represents a game where a group of Agents have to catch as many Pokemons (of varying value) on a directed weighted 
