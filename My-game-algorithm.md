@@ -1,6 +1,6 @@
 ## Update list
 
-This method gets a string of pokemon and a string of agent
+* This method gets a string of pokemon and a string of agent
 from the client and load them to object pokemon 
 and object agent.
 
@@ -11,7 +11,7 @@ and object agent.
 
 ## Call of duty
 
-This method sets pokemon for each agent by calling allocate method below.
+* This method sets pokemon for each agent by calling allocate method below.
 
 [call_of_duty](https://github.com/B-O-Y-group/OOP-Ex4/blob/master/client_python/Characters/MyGame.py#L75)
 
@@ -30,7 +30,8 @@ and the Pokemon to catch.
 * pokSrc: the source of the edge the pokemon is on.      
 * pokDest: the destination of the edge the pokemon is on.  
 * explore: list of the path of the agent.
-return true if the edge on which the Pokemon is located is in the agent path list.  
+
+* return true if the edge on which the Pokemon is located is in the agent path list.  
 
 [Is_on_the_way](https://github.com/B-O-Y-group/OOP-Ex4/blob/master/client_python/Characters/MyGame.py#L127)
 
@@ -59,7 +60,7 @@ by calculating the distance between the pokemon position and every edge node.
 
 ## Shortest path
 
-This algorithm using dijkstra and search for each node the maximum weight from him to all the other
+* This algorithm using dijkstra and search for each node the maximum weight from him to all the other
 and then search for the minimum of all the max weight of each the return is the node we find.
 
 [Shortest_path](https://github.com/B-O-Y-group/OOP-Ex4/blob/26e870835b4cca7352ae068f89af644d34e1101b/client_python/src/GraphAlgo.py#L152)
